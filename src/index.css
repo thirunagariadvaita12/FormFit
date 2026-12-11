@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #39ff88;   /* electric green = good */
+  --color-bad: #ff3b4f;      /* red = form error */
+}
+
+html, body, #root {
+  height: 100%;
+}
+body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
